@@ -1,0 +1,13 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile Student Book Exchange System",
+            "type": "shell",
+            "command": "cmd",
+            "args": ["/c", "run.bat", "compile"],
+            "group": {"kind": "build", "isDefault": true},
+            "problemMatcher": "$javac"
+        }
+    ]
+}

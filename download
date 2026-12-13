@@ -1,0 +1,5 @@
+bin/
+out/
+sources.txt
+config/db.properties
+*.class
